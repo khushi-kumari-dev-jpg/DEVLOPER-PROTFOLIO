@@ -11,10 +11,8 @@ Welcome to my developer portfolio! I am a B.Sc. Data Science student at K.R. Man
 
 ## My Projects
 
-### 1. A3 Assignment
-- [View Repository](https://github.com/khushi-kumari-dev-jpg/A3-Assignment)
 
-### 2. CSE103 Lab – A4 Assignment
+### 1. CSE103 Lab – A4 Assignment
 - [View Repository](https://github.com/khushi-kumari-dev-jpg/LAB-4-CS)
 
 ## Connect With Me
